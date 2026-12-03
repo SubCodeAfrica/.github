@@ -4,9 +4,9 @@ We are software developers building, deploying and shipping software application
 
 **products:** [deploy.tz](https://deploy.tz) · [tunnel.africa](https://tunnel.africa)
 
-**stack:** go, python, django, html/css/js
+**stack:** Go, Python, Django, html/css/js
 
-**clients:** telcos, fintechs, energy companies, edtech, ERPs across TZ/KE/UG/RW
+**Verticals:** Telcos, Fintechs, Energy, EdTech, ERPs across TZ/KE/UG and Africa
 
 **work:** TISPA, TEHAMA Awards, Binary Labs, Rashal Energies, Her Codebase, Python tanzania, UbuCon Tanzania among others.
 
