@@ -1,6 +1,6 @@
 ![SubCode Africa](./subcode-logo.png)
 
-We are software developers building, shipping and helping companies in their digital transformation journey.
+We are software developers building, deploying and shipping software applications thereby helping companies in their digital transformation journey.
 
 **products:** [deploy.tz](https://deploy.tz) · [tunnel.africa](https://tunnel.africa)
 
