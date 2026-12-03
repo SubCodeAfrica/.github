@@ -1,6 +1,6 @@
 ![SubCode Africa](./subcode-logo.png)
 
-software shop from dar es salaam. we build things.
+We are software developers building, shipping and helping companies in their digital transformation journey.
 
 **products:** [deploy.tz](https://deploy.tz) · [tunnel.africa](https://tunnel.africa)
 
@@ -8,8 +8,8 @@ software shop from dar es salaam. we build things.
 
 **clients:** telcos, fintechs, energy companies, edtech, ERPs across TZ/KE/UG/RW
 
-**work:** TISPA, TEHAMA awards, binary labs, rashal energies, django girls TZ, python tanzania — among others.
+**work:** TISPA, TEHAMA Awards, Binary Labs, Rashal Energies, Her Codebase, Python tanzania, UbuCon Tanzania among others.
 
-open source contributors, all of us. active in django girls, python tanzania, linux, golang, and devops communities across east africa.
+open source contributors, all of us. active in Her codebase, Python Tanzania, Linux, Golang, and DevOps communities across East Africa.
 
 → [subcode.africa](https://subcode.africa)
